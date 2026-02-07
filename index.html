@@ -12,7 +12,6 @@
             scroll-behavior: smooth;
             transition: background-color 0.8s ease;
             background-color: #f4eee0; 
-            background-image: url("https://github.com/preceyfernandes/grandmajute/blob/main/background.png");
         }
         
         h1, h2, h3, .serif {
@@ -24,7 +23,8 @@
         }
 
         .earthy-gradient {
-            background-image: url('https://github.com/preceyfernandes/grandmajute/blob/main/home.png'); 
+            /* Using the simple relative path for GitHub Pages compatibility */
+            background-image: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), url('home.png'); 
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -110,7 +110,7 @@
     <section id="story" data-bg="#ede0d4" class="py-32 px-6">
         <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
             <div class="relative">
-                <img src="https://github.com/preceyfernandes/grandmajute/blob/main/grandma.png" alt="Jute Fiber Craftsmanship" class="w-full h-[500px] object-cover rounded-lg shadow-2xl">
+                <img src="grandma.png" alt="Jute Fiber Craftsmanship" class="w-full h-[500px] object-cover rounded-lg shadow-2xl" onerror="this.src='https://images.unsplash.com/photo-1544816153-097305944931?auto=format&fit=crop&q=80&w=1000'">
                 <div class="absolute -bottom-6 -right-6 bg-amber-50 p-8 rounded-lg shadow-xl hidden md:block border-l-4 border-amber-600">
                     <p class="serif italic text-2xl text-stone-700">"Then make them. The world needs more of what you are holding."</p>
                     <p class="mt-2 text-sm uppercase tracking-widest text-stone-500">— The Mysterious Grandma</p>
@@ -146,21 +146,21 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
                 <div class="group">
                     <div class="relative mb-6 overflow-hidden rounded-lg aspect-[4/5] bg-stone-200">
-                        <img src="https://github.com/preceyfernandes/grandmajute/blob/main/jute1.webp" alt="Hessian Jute" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <img src="jute1.webp" alt="Hessian Jute" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1589365278144-c9e705f843ba?auto=format&fit=crop&q=80&w=500'">
                     </div>
                     <h3 class="text-2xl mb-3 serif italic">Hessian Jute (Burlap)</h3>
                     <p class="text-stone-600 text-sm leading-relaxed mb-4">The most popular choice for fashion and gifting. Tighter weave, smoother finish.</p>
                 </div>
                 <div class="group">
                     <div class="relative mb-6 overflow-hidden rounded-lg aspect-[4/5] bg-stone-200">
-                        <img src="https://github.com/preceyfernandes/grandmajute/blob/main/jute2.webp" alt="Jute Canvas" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <img src="jute2.webp" alt="Jute Canvas" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1590739225287-bd31519780c3?auto=format&fit=crop&q=80&w=500'">
                     </div>
                     <h3 class="text-2xl mb-3 serif italic">Jute-Cotton Canvas</h3>
                     <p class="text-stone-600 text-sm leading-relaxed mb-4">A sophisticated blend (Juco) combining strength with softness.</p>
                 </div>
                 <div class="group">
                     <div class="relative mb-6 overflow-hidden rounded-lg aspect-[4/5] bg-stone-200">
-                        <img src="https://github.com/preceyfernandes/grandmajute/blob/main/jute3.webp" alt="Sacking Jute" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <img src="jute3.webp" alt="Sacking Jute" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://images.unsplash.com/photo-1528190336454-13cd56b45b5a?auto=format&fit=crop&q=80&w=500'">
                     </div>
                     <h3 class="text-2xl mb-3 serif italic">Sacking (Gunny Cloth)</h3>
                     <p class="text-stone-600 text-sm leading-relaxed mb-4">Heavy duty, incredibly strong, designed for extreme handling.</p>
@@ -177,7 +177,7 @@
                 <p class="text-stone-600 max-w-xl mx-auto">Handpicked collections for every occasion. Sustainable, stylish, and durable.</p>
             </div>
             
-            <!-- Category 1: Lifestyle & Fashion (3x3 Grid) -->
+            <!-- Category 1: Lifestyle & Fashion -->
             <div class="mb-24">
                 <div class="flex items-center gap-4 mb-10">
                     <h3 class="text-3xl serif italic text-emerald-900 whitespace-nowrap">Lifestyle & Fashion</h3>
@@ -186,22 +186,22 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
                     <script>
                         const fashionProducts = [
-                            { name: "Product 1", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img1.webp"},
-                            { name: "Product 2", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img2.webp"},
-                            { name: "Product 3", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img3.webp"},
-                            { name: "Product 4", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img4.webp"},
-                            { name: "Product 5", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img5.webp"},
-                            { name: "Product 6", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img6.webp"},
-                            { name: "Product 7", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img7.webp"},
-                            { name: "Product 8", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img8.webp"},
-                            { name: "Product 9", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat1_img9.webp"}
+                            { name: "Product 1", price: 100, moq: 50, img: "cat1_img1.webp"},
+                            { name: "Product 2", price: 100, moq: 50, img: "cat1_img2.webp"},
+                            { name: "Product 3", price: 100, moq: 50, img: "cat1_img3.webp"},
+                            { name: "Product 4", price: 100, moq: 50, img: "cat1_img4.webp"},
+                            { name: "Product 5", price: 100, moq: 50, img: "cat1_img5.webp"},
+                            { name: "Product 6", price: 100, moq: 50, img: "cat1_img6.webp"},
+                            { name: "Product 7", price: 100, moq: 50, img: "cat1_img7.webp"},
+                            { name: "Product 8", price: 100, moq: 50, img: "cat1_img8.webp"},
+                            { name: "Product 9", price: 100, moq: 50, img: "cat1_img9.webp"}
                         ];
 
                         fashionProducts.forEach(p => {
                             document.write(`
                                 <div class="bg-white rounded-sm shadow-sm border border-stone-100 overflow-hidden group flex flex-col">
                                     <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
-                                        <img src="${p.img}?auto=format&fit=crop&w=500&q=80" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                        <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1544816153-097305944931?auto=format&fit=crop&w=500&q=80'">
                                     </div>
                                     <div class="p-6 flex-grow flex flex-col">
                                         <h4 class="text-xl mb-3 serif italic text-stone-900">${p.name}</h4>
@@ -224,7 +224,7 @@
                 </div>
             </div>
 
-            <!-- Category 2: Events & Gifting (3x3 Grid) -->
+            <!-- Category 2: Events & Gifting -->
             <div>
                 <div class="flex items-center gap-4 mb-10">
                     <h3 class="text-3xl serif italic text-stone-700 whitespace-nowrap">Events & Gifting</h3>
@@ -233,22 +233,22 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
                     <script>
                         const eventProducts = [
-                            { name: "Product 1", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp"},
-                            { name: "Product 2", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 3", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 4", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 5", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 6", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 7", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 8", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" },
-                            { name: "Product 9", price: 100, moq: 50, img: "https://github.com/preceyfernandes/grandmajute/blob/main/cat2_img1.webp" }
+                            { name: "Product 1", price: 100, moq: 50, img: "cat2_img1.webp"},
+                            { name: "Product 2", price: 100, moq: 50, img: "cat2_img2.webp" },
+                            { name: "Product 3", price: 100, moq: 50, img: "cat2_img3.webp" },
+                            { name: "Product 4", price: 100, moq: 50, img: "cat2_img4.webp" },
+                            { name: "Product 5", price: 100, moq: 50, img: "cat2_img5.webp" },
+                            { name: "Product 6", price: 100, moq: 50, img: "cat2_img6.webp" },
+                            { name: "Product 7", price: 100, moq: 50, img: "cat2_img1.webp" },
+                            { name: "Product 8", price: 100, moq: 50, img: "cat2_img2.webp" },
+                            { name: "Product 9", price: 100, moq: 50, img: "cat2_img3.webp" }
                         ];
 
                         eventProducts.forEach(p => {
                             document.write(`
                                 <div class="bg-white rounded-sm shadow-sm border border-stone-100 overflow-hidden group flex flex-col">
                                     <div class="relative overflow-hidden aspect-[4/5] bg-stone-100">
-                                        <img src="${p.img}?auto=format&fit=crop&w=500&q=80" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                        <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1591348122449-02525d7ba3f6?auto=format&fit=crop&w=500&q=80'">
                                     </div>
                                     <div class="p-6 flex-grow flex flex-col">
                                         <h4 class="text-xl mb-3 serif italic text-stone-900">${p.name}</h4>
@@ -285,8 +285,8 @@
                 </div>
                 <div class="flex-1 order-1 md:order-2">
                     <div class="grid grid-cols-2 gap-4">
-                        <img src="file:///C:/Users/heral/Grandma/logo_img.webp" alt="Logo Printing" class="rounded-lg shadow-lg mt-8">
-                        <img src="file:///C:/Users/heral/Grandma/logo_bag.webp" alt="Finished Bag" class="rounded-lg shadow-lg">
+                        <img src="logo_img.webp" alt="Logo Printing" class="rounded-lg shadow-lg mt-8" onerror="this.src='https://images.unsplash.com/photo-1606813907291-d86ebb9b740e?auto=format&fit=crop&q=80&w=500'">
+                        <img src="logo_bag.webp" alt="Finished Bag" class="rounded-lg shadow-lg" onerror="this.src='https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&q=80&w=500'">
                     </div>
                 </div>
             </div>
